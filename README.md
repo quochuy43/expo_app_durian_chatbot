@@ -1,50 +1,110 @@
-# Welcome to your Expo app 👋
+# Durian Consultant - AI System for Identifying and Analyzing Durian tree diseases, providing solutions and treatment procedures for healthy tree
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+An **AI-powered system for identifying and analyzing durian tree diseases**, providing **treatment solutions, care procedures, and market information** to support durian farmers and consumers.
 
-## Get started
+This project integrates **Computer Vision**, **AI Chatbot (RAG)**, and **Speech-to-Text** technologies into a **mobile application + backend system**, aiming to help farmers detect diseases early, reduce crop losses, and optimize farming decisions.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## Project Overview
 
-2. Start the app
+Durian is a high-value agricultural product but is vulnerable to many diseases such as fruit rot, leaf blight, anthracnose, and mealybugs. Traditional disease diagnosis relies heavily on experience or experts, which is often **costly, time-consuming, and unavailable on-site**.
 
-   ```bash
-   npx expo start
-   ```
+**Durian Consultant** was developed to solve this problem by:
 
-In the output, you'll find options to open the app in a
+* Automatically detecting durian diseases from images
+* Providing intelligent treatment and care advice via chatbot
+* Supporting voice-based interaction for farmers
+* Supplying weather forecasts and real-time durian prices
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Key Features
 
-## Get a fresh project
+### Disease Identification via Images
 
-When you're ready, run:
+* Users take photos of durian leaves, stems, or fruits
+* The system analyzes images and identifies:
 
-```bash
-npm run reset-project
-```
+  * Disease type
+  * Severity level
+  * Recommended treatment procedures
+* Helps detect diseases early to reduce yield loss
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### Agricultural Advisory Chatbot
 
-## Learn more
+* Conversational Q&A interface
+* Provides:
 
-To learn more about developing your project with Expo, look at the following resources:
+  * Disease treatment guidance
+  * Preventive care instructions
+  * General durian farming knowledge
+  * Market and price information
+* Built with **Retrieval-Augmented Generation (RAG)** for accurate, domain-specific answers
+* <img width="975" height="694" alt="image" src="https://github.com/user-attachments/assets/fa901e10-9dca-4e47-bcf4-865e558fda33" />
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
-## Join the community
+### Voice Interaction (Speech-to-Text)
 
-Join our community of developers creating universal apps.
+* Farmers can describe tree conditions using voice
+* Voice input is converted to text and processed by the system
+* Improves usability for non-technical users
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Weather & Market Integration
+
+* Weather API integration for:
+
+  * Current and future weather forecasts
+  * Better planning for crop care
+* Real-time durian price updates
+
+---
+
+## 🛠 Technologies Used
+
+### Backend
+
+* **Python, FastAPI**
+* **AI / ML**:
+
+  * Computer Vision: **YOLO11n-cls** (disease classification)
+  * Speech-to-Text: **Whisper**
+  * Chatbot: **Large Language Model + RAG**
+  * Frameworks: **LangChain, LangGraph, Langsmith**
+* **Database**: **MongoDB, QDRant**
+* **Dataset**: **https://huggingface.co/datasets/quochuy6543/durian_audio_updated_v**
+* **APIs**:
+
+  * Weather API
+  * Market price API
+
+---
+
+### Frontend (Mobile App)
+
+* **Expo / React Native**
+* User-friendly mobile interface
+* Features:
+
+  * Upload or take photos to detect diseases
+  * Chatbot interaction (text & voice)
+  * Weather and price display
+  * Post articles or interact with others on the durian community
+
+🔗 Frontend Repository:
+[https://github.com/quochuy43/main_expo_app_durian_chatbot](https://github.com/quochuy43/main_expo_app_durian_chatbot)
+
+---
+
+## Authors
+
+* **Lê Văn Quốc Huy** (Team leader)
+* **Hoàng Tiến Đạt**
+* **Trần Bá Đình Lâm**
+
+---
+
+## Video demo
+https://drive.google.com/file/d/1uDjHxh2Sq6_pjdh0dWmMlS9j1INNAraw/view?usp=drive_link
+
+---
